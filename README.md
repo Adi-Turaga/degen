@@ -1,5 +1,7 @@
 # degen
 
+# THIS IS AN OUTDATED REPOSITORY => go to https://github.com/Adi-Turaga/degen2 for the latest project
+
 `degen` is FPGA-based programmable delay/pulse generator (hence the name `degen`) **for a photoacoustic imaging, synchronized to a portable ultrasound system's trigger signal**. Generates _three independently-timed pulse outputs per trigger_ (can effectively select between two or three), driving separate external channels, _with register configuration over UART_ from the portable ultrasound system. ***Based on the DG535 digital pulse generator***
 
 ## Motivation
